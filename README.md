@@ -6,9 +6,11 @@
 
 **Flutter, Dart, DeepAR, Provider, Kakao SDK**
 
-![Capture 홈 화면에서 사용하는 배너 에셋](assets/images/home-banner-1.png)
+## 주요 화면
 
-*홈 화면에 사용한 배너 에셋입니다.*
+| 홈 | 상품 검색 | AR 가상 착용 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="200" alt="추천 모자와 상품 탐색 메뉴가 표시된 홈 화면"> | <img src="docs/screenshots/search.png" width="200" alt="검색창과 추천 상품이 표시된 검색 화면"> | <img src="docs/screenshots/ar-try-on.png" width="200" alt="카메라 화면에 분홍색 모자 효과를 적용한 AR 착용 화면"> |
 
 ## 사용 흐름
 
